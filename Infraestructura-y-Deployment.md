@@ -4,7 +4,7 @@
 
 Todo el aprovisionamiento vive en el repositorio de infraestructura (`smart-table-os-infra`) usando un módulo reutilizable (`modules/environment`) instanciado para **Dev** y **Prod**:
 
-- **Resource Group:** `rg-smarttable-os` (`eastus2`)
+- **Resource Group:** `rg-smarttable-os` (`mexicocentral`)
 - **Ambiente Dev:**
   - App Service Plan Linux `B1`: `asp-smarttable-dev-andreshu`
   - Web App Backend: `https://smarttable-api-dev-andreshu.azurewebsites.net`
